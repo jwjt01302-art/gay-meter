@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e040fb" />
+  <meta name="description" content="輸入名稱，測出你是Gay的機率！" />
+  <title>你是Gay嗎？</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button class="theme-btn" id="themeBtn" title="切換主題" aria-label="切換亮/暗色主題">🌙</button>
+
+  <div class="card">
+    <h1 class="title">🏳️‍🌈 Gay 測試儀</h1>
+    <p class="subtitle">輸入名稱，立刻揭曉你的彩虹指數！</p>
+
+    <div class="input-group">
+      <label for="nameInput">你的名稱</label>
+      <input
+        type="text"
+        id="nameInput"
+        placeholder="輸入名稱…"
+        maxlength="30"
+        autocomplete="off"
+        inputmode="text"
+      />
+      <span class="error-msg" id="errorMsg" role="alert"></span>
+    </div>
+
+    <button class="calc-btn" id="calcBtn">測測看 🌈</button>
+
+    <div class="result" id="result" role="status" aria-live="polite">
+      <span class="result-name" id="resultName"></span>
+      <span class="result-percent" id="resultPct"></span>
+      <span class="result-label">你是Gay的機率</span>
+      <span class="result-emoji" id="resultEmoji"></span>
+    </div>
+
+    <p class="footer">純娛樂，不代表任何立場 ✨</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
